@@ -1,0 +1,63 @@
+.content-area {
+    max-width: 1200px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 80px;
+    margin-top: 20px;
+}
+
+.user-card {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+    min-width: 245px;
+}
+
+.user-card:hover {
+    transform: translateY(-4px);
+}
+
+.user-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 8px;
+}
+
+.user-card h3 {
+    margin: 8px 0 4px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.user-card p {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 2px 0;
+}
+
+.loading,
+.placeholder {
+    font-size: 1.2rem;
+    color: #666;
+    margin-top: 20px;
+}
+
+.subtitle-red {
+    color: red;
+    font-weight: 500;
+}
+
+.subtitle-green {
+    color: green;
+    font-weight: 500;
+}
